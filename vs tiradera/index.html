@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Tiradera al Martin Rojas</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    h1, h2, h3, h5, p {
+      margin-bottom: 15px;
+    }
+
+    .imagen {
+      display: none;
+      margin-top: 20px;
+      max-width: 100%;
+      height: auto;
+    }
+
+    .botones {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin: 20px 0;
+    }
+
+    .botones button {
+      padding: 10px 15px;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      background-color: #f0f0f0;
+      transition: background-color 0.3s;
+    }
+
+    .botones button:hover {
+      background-color: #ddd;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      margin-bottom: 15px;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 10px;
+      }
+
+      h1 {
+        font-size: 24px;
+      }
+
+      p {
+        font-size: 16px;
+        text-align: justify;
+        max-width: 100%;
+      }
+
+      .botones {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .botones button {
+        width: 100%;
+        font-size: 18px;
+      }
+
+      .imagen {
+        margin-top: 10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Martin Rojas</h1>
+  <img src="imgmartin/martinrojas.jpeg" alt="Martin Rojas" width="300">
+
+  <p><strong>Martin Rojas</strong> nació en una familia humilde en Lares
+      (provincia de Calca), Perú. Desde niño mostró un gran talento para la
+      música, escribiendo sus primeras canciones a los 14 años y aprendiendo
+      guitarra de manera autodidacta. Influenciado por artistas como Stiffy,
+      Agufortnite2008 y Beethoven, combinó la pasión por la poesía con ritmos latinos modernos.</p>
+
+  <p>En 2022, lanzó su primer mixtape independiente,
+     <a target="_blank" href="https://youtu.be/-z-8xeWRNUo">"Calculo renal"</a>,
+      el cual tuvo buena recepción en plataformas digitales y le abrió puertas en
+       la escena underground de Perú. Sin embargo, fue a fin de 2022 cuando su 
+       carrera explotó con el sencillo <a target="_blank"      href="https://youtu.be/WdM5TpxwMvE">"$$FUCK CROMAÑONES$$"</a>,
+        una balada urbana que alcanzó el #3 en Spotify Latinoamérica y lo catapultó a la fama.</p>
+
+  <h6>dillom es una puta mierda</h6>
+
+  <p><strong>Versiones de Martin:</strong></p>
+
+  <!-- Botones -->
+  <div class="botones">
+    <button onclick="mostrarImagen('img1')">Noob</button>
+    <button onclick="mostrarImagen('img2')">Pro</button>
+    <button onclick="mostrarImagen('img3')">Hacker</button>
+    <button onclick="mostrarImagen('img4')">Dios</button>
+  </div>
+
+  <!-- Imágenes ocultas -->
+  <div>
+    <img id="img1" class="imagen" src="imgmartin/noob.jpeg" alt="Noob">
+    <img id="img2" class="imagen" src="imgmartin/pro.jpeg" width="250" alt="Pro">
+    <img id="img3" class="imagen" src="imgmartin/hacker.jpeg" width="400" alt="Hacker">
+    <img id="img4" class="imagen" src="imgmartin/martinxdd.jpeg" width="300" alt="Dios">
+  </div>
+
+  <script>
+    function mostrarImagen(id) {
+      const imagenes = document.querySelectorAll('.imagen');
+      imagenes.forEach(img => img.style.display = 'none');
+      document.getElementById(id).style.display = 'block';
+    }
+  </script>
+
+</body>
+
+</html>
+
